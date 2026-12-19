@@ -1,5 +1,5 @@
 /* Hibr service worker: offline shell for the app, never touches API calls. */
-const CACHE = 'hibr-shell-v1';
+const CACHE = 'hibr-shell-v2';
 const SHELL = ['./', './manifest.webmanifest', './icons/icon-192.png'];
 
 self.addEventListener('install', (event) => {
